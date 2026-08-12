@@ -8,8 +8,6 @@
   <a href="https://caine-21.github.io/">🌐 个人项目主页 Portfolio</a>
   ·
   <a href="https://videopromptqa.netlify.app/">🎬 Video Evaluation Web Beta</a>
-  ·
-  <a href="mailto:caine211345@gmail.com">✉️ 联系我</a>
 </p>
 
 </div>
@@ -24,6 +22,27 @@
 - 🧱 当前聚焦 AI 应用工程：显式 state、typed contract、grounding、guardrail 与 HITL
 - 🔍 关注的问题：模型出错时，系统能否识别、解释、回查，并在必要时停下来交给人
 - 🎯 求职方向：AI 应用开发工程师 / Agent Engineer / AI QA / AI Product Engineer
+
+## 📫 联系方式
+
+<table>
+  <tr>
+    <td>📱 <strong>电话</strong></td>
+    <td>150-3566-8983</td>
+  </tr>
+  <tr>
+    <td>✉️ <strong>邮箱</strong></td>
+    <td><a href="mailto:caine211345@gmail.com">caine211345@gmail.com</a></td>
+  </tr>
+  <tr>
+    <td>🐙 <strong>GitHub</strong></td>
+    <td><a href="https://github.com/caine-21">github.com/caine-21</a></td>
+  </tr>
+  <tr>
+    <td>🌐 <strong>Portfolio</strong></td>
+    <td><a href="https://caine-21.github.io/">caine-21.github.io</a></td>
+  </tr>
+</table>
 
 ## 🧭 我在构建什么
 
@@ -49,7 +68,6 @@
 - 🌐 **个人项目主页 / Portfolio**：https://caine-21.github.io/
 - 🐙 **GitHub 代码仓库**：https://github.com/caine-21
 - 🎬 **Video Evaluation Web Beta**：https://videopromptqa.netlify.app/
-- ✉️ **Email**：caine211345@gmail.com
 
 <div align="center">
 
